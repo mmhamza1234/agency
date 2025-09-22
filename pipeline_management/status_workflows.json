@@ -1,0 +1,191 @@
+{
+  "pipeline_statuses": {
+    "1": {
+      "status": "Not Contacted",
+      "next_possible": ["First Email Sent", "Invalid Contact Info"],
+      "required_actions": ["Research contact info", "Send initial email"],
+      "timeline": "Immediate",
+      "priority": "High"
+    },
+    "2": {
+      "status": "First Email Sent", 
+      "next_possible": ["Auto-Reply Received", "Response Received - Interested", "Response Received - Not Interested", "Response Received - Maybe Later", "Follow-up 1 Sent", "Email Bounced"],
+      "required_actions": ["Wait 5-7 days", "Check for responses", "Send follow-up if no response"],
+      "timeline": "5-7 days",
+      "priority": "Medium"
+    },
+    "3": {
+      "status": "Email Bounced",
+      "next_possible": ["Invalid Contact Info", "First Email Sent"],
+      "required_actions": ["Research new contact info", "Update email address", "Resend email"],
+      "timeline": "1-2 days",
+      "priority": "High"
+    },
+    "4": {
+      "status": "Auto-Reply Received",
+      "next_possible": ["Response Received - Interested", "Response Received - Not Interested", "Follow-up 1 Sent"],
+      "required_actions": ["Wait for human response", "Send follow-up if needed"],
+      "timeline": "7-10 days",
+      "priority": "Medium"
+    },
+    "5": {
+      "status": "Follow-up 1 Sent",
+      "next_possible": ["Response Received - Interested", "Response Received - Not Interested", "Response Received - Maybe Later", "Follow-up 2 Sent"],
+      "required_actions": ["Wait 7-10 days", "Send second follow-up if no response"],
+      "timeline": "7-10 days",
+      "priority": "Medium"
+    },
+    "6": {
+      "status": "Follow-up 2 Sent",
+      "next_possible": ["Response Received - Interested", "Response Received - Not Interested", "Follow-up 3 Sent"],
+      "required_actions": ["Wait 10-14 days", "Send final follow-up"],
+      "timeline": "10-14 days",
+      "priority": "Medium"
+    },
+    "7": {
+      "status": "Follow-up 3 Sent",
+      "next_possible": ["Response Received - Interested", "Response Received - Not Interested", "Postponed - 3 Months"],
+      "required_actions": ["Wait 2 weeks", "Archive or set long-term reminder"],
+      "timeline": "14 days",
+      "priority": "Low"
+    },
+    "8": {
+      "status": "Response Received - Interested",
+      "next_possible": ["Call Scheduled", "Proposal Requested"],
+      "required_actions": ["Schedule call or send information", "Qualify interest level"],
+      "timeline": "1-3 days",
+      "priority": "Very High"
+    },
+    "9": {
+      "status": "Response Received - Not Interested",
+      "next_possible": ["Rejected - Final", "Postponed - 6 Months"],
+      "required_actions": ["Archive or set long-term reminder", "Document reason"],
+      "timeline": "Immediate",
+      "priority": "Low"
+    },
+    "10": {
+      "status": "Response Received - Maybe Later",
+      "next_possible": ["Postponed - 3 Months", "Postponed - 6 Months", "Postponed - 1 Year"],
+      "required_actions": ["Set reminder based on their timeline", "Document when to reconnect"],
+      "timeline": "As specified by prospect",
+      "priority": "Low"
+    },
+    "11": {
+      "status": "Call Scheduled",
+      "next_possible": ["Call Completed - Positive", "Call Completed - Negative"],
+      "required_actions": ["Prepare call agenda", "Confirm attendance", "Conduct call"],
+      "timeline": "Per scheduled date",
+      "priority": "Very High"
+    },
+    "12": {
+      "status": "Call Completed - Positive",
+      "next_possible": ["Proposal Requested", "Under Negotiation"],
+      "required_actions": ["Send follow-up", "Prepare proposal if requested"],
+      "timeline": "1-2 days",
+      "priority": "Very High"
+    },
+    "13": {
+      "status": "Call Completed - Negative",
+      "next_possible": ["Rejected - Final", "Postponed - 6 Months"],
+      "required_actions": ["Document feedback", "Archive or set reminder"],
+      "timeline": "Immediate",
+      "priority": "Low"
+    },
+    "14": {
+      "status": "Proposal Requested",
+      "next_possible": ["Proposal Sent"],
+      "required_actions": ["Prepare customized proposal", "Include pricing and terms"],
+      "timeline": "3-5 days",
+      "priority": "Very High"
+    },
+    "15": {
+      "status": "Proposal Sent",
+      "next_possible": ["Under Negotiation", "Response Received - Not Interested", "Response Received - Maybe Later"],
+      "required_actions": ["Follow up in 7-10 days", "Answer questions"],
+      "timeline": "7-10 days",
+      "priority": "High"
+    },
+    "16": {
+      "status": "Under Negotiation",
+      "next_possible": ["Agreement Signed - REPRESENTED", "Rejected - Final", "On Hold - Internal Review"],
+      "required_actions": ["Continue negotiations", "Address concerns", "Finalize terms"],
+      "timeline": "2-4 weeks",
+      "priority": "Very High"
+    },
+    "17": {
+      "status": "Agreement Signed - REPRESENTED",
+      "next_possible": ["Active Partnership"],
+      "required_actions": ["Celebrate!", "Begin onboarding", "Set up operations"],
+      "timeline": "Success!",
+      "priority": "Success"
+    },
+    "18": {
+      "status": "Rejected - Final",
+      "next_possible": ["Archived"],
+      "required_actions": ["Document lessons learned", "Archive record"],
+      "timeline": "Final",
+      "priority": "Archive"
+    },
+    "19": {
+      "status": "Postponed - 3 Months",
+      "next_possible": ["First Email Sent"],
+      "required_actions": ["Set 3-month reminder", "Update market conditions"],
+      "timeline": "3 months",
+      "priority": "Dormant"
+    },
+    "20": {
+      "status": "Postponed - 6 Months",
+      "next_possible": ["First Email Sent"],
+      "required_actions": ["Set 6-month reminder", "Monitor company developments"],
+      "timeline": "6 months", 
+      "priority": "Dormant"
+    },
+    "21": {
+      "status": "Postponed - 1 Year",
+      "next_possible": ["First Email Sent"],
+      "required_actions": ["Set annual reminder", "Review market conditions"],
+      "timeline": "1 year",
+      "priority": "Dormant"
+    },
+    "22": {
+      "status": "Invalid Contact Info",
+      "next_possible": ["Not Contacted", "Company Closed/Merged"],
+      "required_actions": ["Research new contacts", "Verify company status"],
+      "timeline": "Immediate",
+      "priority": "High"
+    },
+    "23": {
+      "status": "Company Closed/Merged",
+      "next_possible": ["Archived"],
+      "required_actions": ["Remove from database", "Research successor company"],
+      "timeline": "Immediate",
+      "priority": "Archive"
+    },
+    "24": {
+      "status": "On Hold - Internal Review",
+      "next_possible": ["Under Negotiation", "Response Received - Maybe Later"],
+      "required_actions": ["Follow up monthly", "Provide additional information"],
+      "timeline": "Monthly check-ins",
+      "priority": "Medium"
+    }
+  },
+  "success_pathway": [
+    "Not Contacted",
+    "First Email Sent", 
+    "Response Received - Interested",
+    "Call Scheduled",
+    "Call Completed - Positive",
+    "Proposal Requested",
+    "Proposal Sent",
+    "Under Negotiation", 
+    "Agreement Signed - REPRESENTED"
+  ],
+  "email_triggers": {
+    "First Email Sent": "initial_contact",
+    "Follow-up 1 Sent": "follow_up_1",
+    "Follow-up 2 Sent": "follow_up_2", 
+    "Follow-up 3 Sent": "follow_up_3",
+    "Proposal Sent": "proposal_cover_letter",
+    "Call Completed - Positive": "post_call_follow_up"
+  }
+}
